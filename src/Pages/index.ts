@@ -1,2 +1,4 @@
 import Home from "./Home/Home";
-export {Home};
+import NotFound from "./NotFound/NotFound";;
+
+export {Home, NotFound};

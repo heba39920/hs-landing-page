@@ -18,4 +18,5 @@ import icon5 from "./icon5.png";
 import icon6 from "./icon6.png";
 import footerImg from "./footerImage.png";
 import person from "./person.png";
-export {logo, AiImage, team1, team2, team3, team4, team5, team6, team7, team8,features, featuresBg, icon1,icon2,icon3, icon4, icon5, icon6, footerImg, person};
+import notfound from "./notfound.jpg";
+export {logo, AiImage, team1, team2, team3, team4, team5, team6, team7, team8,features, featuresBg, icon1,icon2,icon3, icon4, icon5, icon6, footerImg, person, notfound};

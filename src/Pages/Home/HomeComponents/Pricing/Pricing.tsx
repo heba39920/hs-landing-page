@@ -30,9 +30,7 @@ const Pricing = () => {
   return (
     <section className={`text-center text-[var(--white)] py-30 bgPricing border-b border-[#25252733]`}>
       <h2 className="text-4xl ">A plan for every need.</h2>
-         <div className="popular-span ">
-          Most Popular
-          </div>
+      
       <p className="text-[#828386] text-xl pt-4 pb-14">
         Whether you are just starting or require massive scale, we have a
         solution.
@@ -66,7 +64,9 @@ const Pricing = () => {
           }
           spanBg="pricing-span2"
           >
-       
+          <div className="popular-span ">
+          Most Popular
+          </div>
      </PricingCard>   
         <PricingCard
           features={features3}
