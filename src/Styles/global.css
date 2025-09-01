@@ -1,0 +1,187 @@
+:root {
+  --white: #fff;
+  --lightGrey: linear-gradient(180deg, #ffffff 0%, #bababa 100%);
+  --border: linear-gradient(180deg, rgba(255, 255, 255, 0.06) 0%, #1f1f1f 60%);
+  --border2: linear-gradient(180deg, rgba(255, 255, 255, 0.06) 0%, #1f1f1f 10%);
+
+  --bg: linear-gradient(180deg, #1b1b1d 0%, #070708 100%);
+  --text-color: #cbd5e1;
+}
+
+.background {
+  position: fixed;
+  inset: 0;
+  z-index: -12;
+  background-image: url("../assets/Images/hero.png");
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.content {
+  position: relative;
+  z-index: 10;
+  background: var(--bg), linear-gradient(0deg, #ffffff, #ffffff);
+  backdrop-filter: blur(128px);
+}
+
+.btn {
+  border-radius: 26px;
+  background: linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.04),
+      rgba(255, 255, 255, 0.04)
+    ),
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.08) 0%,
+      rgba(255, 255, 255, 0) 31.77%
+    );
+  border: 1px solid #ffffff7a;
+  box-shadow: 0px 1px 3px 0px #00000029;
+  -webkit-border-radius: 26px;
+  -moz-border-radius: 26px;
+  -ms-border-radius: 26px;
+  -o-border-radius: 26px;
+  padding: 8px 15px;
+}
+.btn2 {
+  background: linear-gradient(0deg, #f3f2ff, #f3f2ff),
+    linear-gradient(180deg, #ffffff 0%, #ffffff 100%);
+  padding: 8px 20px;
+  color: #09090a;
+}
+.featureBg {
+  background-image: url("../assets/Images/featuresBg.png");
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+}
+.bgPricing {
+  background-image: url("../assets//Images//pricingBg.png");
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+}
+.pricingCardBg {
+  border: 1px solid #ffffff0f;
+  box-shadow: 0px 4px 10px 0px #0000004d;
+}
+
+.pricingCardBg1 {
+  background: radial-gradient(
+      50% 50% at 50% 50%,
+      rgba(27, 27, 27, 0) 0%,
+      rgba(27, 27, 27, 0) 49.48%
+    ),
+    radial-gradient(
+      50% 50% at 50% 50%,
+      rgba(12, 207, 113, 0.1) 0%,
+      rgba(0, 0, 0, 0) 100%
+    );
+}
+
+.pricingCardBg2 {
+  background: radial-gradient(
+      50% 50% at 50% 50%,
+      rgba(27, 27, 27, 0) 0%,
+      #1b1b1b 49.48%
+    ),
+    radial-gradient(
+      50% 50% at 50% 50%,
+      rgba(195, 140, 245, 0.2) 0%,
+      rgba(26, 26, 26, 0.2) 100%
+    );
+}
+
+.pricingCardBg3 {
+  background: radial-gradient(
+      50% 50% at 50% 50%,
+      rgba(27, 27, 27, 0) 0%,
+      rgba(27, 27, 27, 0) 49.48%
+    ),
+    radial-gradient(
+      50% 50% at 50% 50%,
+      rgba(92, 124, 230, 0.1) 0%,
+      rgba(0, 0, 0, 0) 100%
+    );
+}
+.pricing-span {
+  border: 1px solid #ffffff0f;
+}
+.pricing-span1 {
+  background: linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.02),
+      rgba(255, 255, 255, 0.02)
+    ),
+    linear-gradient(
+      92deg,
+      rgba(16, 141, 81, 0.2) 15.83%,
+      rgba(23, 23, 23, 0.2) 63.01%
+    );
+}
+.pricing-span2 {
+  background: linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.1),
+      rgba(255, 255, 255, 0.1)
+    ),
+    linear-gradient(
+      92deg,
+      rgba(192, 112, 216, 0.3) 15.83%,
+      rgba(23, 23, 23, 0.3) 63.01%
+    ),
+    radial-gradient(
+      50% 50% at 50% 50%,
+      rgba(255, 255, 255, 0.1) 0%,
+      rgba(255, 255, 255, 0) 100%
+    );
+}
+.pricing-span3 {
+  background: linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.1),
+      rgba(255, 255, 255, 0.1)
+    ),
+    linear-gradient(
+      92deg,
+      rgba(192, 112, 216, 0.3) 15.83%,
+      rgba(23, 23, 23, 0.3) 63.01%
+    ),
+    radial-gradient(
+      50% 50% at 50% 50%,
+      rgba(255, 255, 255, 0.1) 0%,
+      rgba(255, 255, 255, 0) 100%
+    );
+}
+.heart-icon {
+  background: linear-gradient(180deg, #10834b -2.68%, #09f785 102.59%);
+}
+.stars-icon {
+  background: linear-gradient(180deg, #c495ff -2.68%, #bf68cf 102.59%);
+}
+.shield-icon {
+  background: linear-gradient(180deg, #5e6ad2 -2.68%, #5790ff 102.59%);
+}
+.support-bg{
+  background: radial-gradient(50% 50% at 50% 50%, rgba(27, 27, 27, 0) 0%, #1B1B1B 49.48%) ;
+  border: 2px solid #FFFFFF05;
+  box-shadow: 0px 4px 10px 0px #0000004D; 
+}
+.supportBg2{
+  background: radial-gradient(50% 50% at 50% 50%, rgba(27, 27, 27, 0) 0%, rgba(27, 27, 27, 0.8) 100%) ,linear-gradient(0deg, rgba(12, 10, 11, 0.5) 0%, rgba(12, 10, 11, 0.5) 100%),radial-gradient(50% 50% at 50% 50%, rgba(155, 126, 238, 0.2) 0%, rgba(0, 0, 0, 0) 100%);
+
+}
+.popular-span{
+  background: radial-gradient(50% 50% at 50% 50%, rgba(27, 27, 27, 0) 0%, #1B1B1B 49.48%),
+linear-gradient(37deg, rgba(195, 140, 245, 0.28) 11.56%, rgba(0, 0, 0, 0) 86.3%),
+linear-gradient(222deg, rgba(255, 255, 255, 0.2) 8.7%, rgba(0, 0, 0, 0) 37.9%);
+border: 1px solid #FFFFFF0A;
+box-shadow: 0px 4px 10px 0px #0000004D;
+color: var(--white);
+position: absolute;
+top: 50px;
+left: 50%;
+z-index: 100;
+}
